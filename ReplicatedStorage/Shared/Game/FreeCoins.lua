@@ -1,0 +1,1 @@
+return { GROUP_ID = 305006599, REWARD = 100, REMOTE = "FreeCoins", CLAIMED = "FreeCoinsClaimed" }

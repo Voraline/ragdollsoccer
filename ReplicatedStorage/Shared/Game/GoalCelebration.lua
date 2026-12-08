@@ -1,0 +1,1 @@
+return { OFFER = "GoalCelebrationOffer", BUY = "GoalCelebrationBuy" }
